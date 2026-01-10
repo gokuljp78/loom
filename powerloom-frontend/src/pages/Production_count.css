@@ -1,0 +1,80 @@
+.production-card {
+  background-color: #1e1e2f; /* dark card background */
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: 20px auto;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.production-card h2 {
+  margin-bottom: 20px;
+  color: #fff;
+  text-align: center;
+}
+
+.production-card form input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background-color: #2a2a3d;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 10px;
+  transition: border 0.2s, background-color 0.2s;
+}
+
+.production-card form input:focus {
+  border: 1px solid #6c63ff;
+  background-color: #33334d;
+}
+
+.production-card form button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background-color: #6c63ff;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.production-card form button:hover {
+  background-color: #574fd6;
+  transform: translateY(-2px);
+}
+
+.production-card .message {
+  margin-top: 10px;
+  color: #4ade80; /* green */
+}
+
+.production-card .payment-section {
+  margin-top: 20px;
+}
+
+.production-card .payment-section button {
+  background-color: #22c55e;
+  margin-bottom: 10px;
+}
+
+.production-card .payment-section button:hover {
+  background-color: #16a34a;
+}
+
+.production-card .payment-data {
+  background-color: #2a2a3d;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.production-card .payment-data p {
+  margin: 5px 0;
+}
