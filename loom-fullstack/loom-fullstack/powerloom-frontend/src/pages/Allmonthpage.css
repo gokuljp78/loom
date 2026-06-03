@@ -1,0 +1,48 @@
+.loom-container {
+  padding: 20px;
+  background: #121212;
+  min-height: 100vh;
+  color: #fff;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1e1e1e;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #333;
+  text-align: center;
+}
+
+th {
+  background: #2a2a2a;
+}
+
+tr:hover {
+  background: #2f2f2f;
+}
+
+.active {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+.closed {
+  color: #f44336;
+  font-weight: bold;
+}
+
+.info {
+  color: #ccc;
+}
+
+.error {
+  color: #ff5252;
+}

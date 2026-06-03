@@ -1,0 +1,115 @@
+.perf-page {
+  color: #e2e8f0;
+  max-width: 1000px;
+  padding-bottom: 2rem;
+}
+
+.perf-back {
+  color: #38bdf8;
+  text-decoration: none;
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.perf-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.perf-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.perf-worker-select {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #f8fafc;
+  min-width: 220px;
+}
+
+.perf-worker-name {
+  margin: 0 0 1.25rem;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.perf-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.perf-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.perf-card.highlight {
+  border-color: #22c55e;
+}
+
+.perf-label {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.perf-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.perf-card.highlight .perf-value {
+  color: #22c55e;
+}
+
+.perf-chart-section {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.perf-chart-section h3 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+}
+
+.perf-chart-section h4 {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.perf-charts-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 700px) {
+  .perf-charts-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.perf-chart-half {
+  min-width: 0;
+}
+
+.perf-page.error {
+  color: #f87171;
+}
